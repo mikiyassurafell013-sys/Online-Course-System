@@ -3,10 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/style.css" />
-    <title>Online Course System</title>
     <meta name="description" content="Discover online courses and learn new skills at your own pace." />
     <title>OnlineLearn - Online Course System</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
 
@@ -15,14 +14,14 @@
         <a href="index.html"><strong>OnlineLearn</strong></a>
       </div>
       <nav aria-label="Main navigation">
-        <a href="index.html">Home </a>
-         <a href="login.html">Log In </a>
-        <a href="signup.html">Sign Up</a>
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="resources.html">Resources</a>
         <a href="dashboard.html">Dashboard</a>
-        <a href="courses.html">Courses </a>
+        <a href="checkout.html">Checkout</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
-        <a href="login.html">Log In </a>
+        <a href="login.html">Log In</a>
         <a href="signup.html">Sign Up</a>
       </nav>
     </header>
@@ -30,7 +29,6 @@
     <hr />
 
     <main>
-
       <section class="hero">
         <h1>Build Your Future Through Learning</h1>
         <p>
@@ -41,125 +39,6 @@
           <a href="signup.html">Get Started</a>
         </div>
       </section>
-      <section class="benefits">
-        <h2>Why Choose OnlineLearn?</h2>
-
-        <p>
-          We provide a flexible learning experience that helps students develop
-          knowledge and practical skills.
-        </p>
-
-        <div class="benefits-list">
-          <article>
-            <h3>Learn Anywhere</h3>
-
-            <p>
-              Access your courses and learning materials wherever you have an
-              internet connection.
-            </p>
-          </article>
-
-          <article>
-            <h3>Flexible Learning</h3>
-
-            <p>
-              Learn at your own pace and organize your studies according to your
-              schedule.
-            </p>
-          </article>
-
-          <article>
-            <h3>Build Your Skills</h3>
-
-            <p>
-              Develop useful skills and gain knowledge that supports your
-              academic and career goals.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="featured-courses" id="courses">
-        <h2>Explore Our Courses</h2>
-
-        <p>
-          Discover courses designed to help you learn, grow, and achieve your
-          goals.
-        </p>
-
-        <div class="course-list">
-          <article class="course-card">
-            <h3>Web Development</h3>
-
-            <p>Learn how to create websites using HTML, CSS, and JavaScript.</p>
-
-            <a href="course-detail.html">View Course</a>
-          </article>
-
-          <article class="course-card">
-            <h3>Programming Fundamentals</h3>
-
-            <p>
-              Understand programming concepts and improve your problem-solving
-              skills.
-            </p>
-
-            <a href="course-detail.html">View Course</a>
-          </article>
-
-          <article class="course-card">
-            <h3>Database Systems</h3>
-
-            <p>Learn how databases store, organize, and manage information.</p>
-            <a href="course-detail.html">View Course</a>
-          </article>
-        </div>
-
-        <p>
-          <a href="courses.html">View All Courses</a>
-        </p>
-      </section>
-
-      <section class="about" id="about">
-        <h2>About OnlineLearn</h2>
-
-        <p>
-          OnlineLearn is an online learning platform that provides students with
-          access to educational opportunities beyond geographical boundaries.
-        </p>
-
-        <p>
-          Our goal is to make learning more accessible and flexible by helping
-          students explore courses, gain knowledge, and develop new skills
-          online.
-        </p>
-      </section>
-
-      <section class="contact" id="contact">
-        <h2>Contact Us</h2>
-
-        <p>
-          Do you have questions, feedback, or suggestions? We would love to hear
-          from you.
-        </p>
-
-        <p>
-          <a href="mailto:support@onlinelearn.example">
-            Contact Our Support Team
-          </a>
-        </p>
-      </section>
-    </main>
-    <footer>
-      <p>&copy; 2026 OnlineLearn. All rights reserved.</p>
-
-      <nav aria-label="Footer navigation">
-        <a href="index.html">Home</a>
-        <a href="courses.html">Courses</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </footer>
 
       <hr />
 
@@ -184,18 +63,102 @@
 
       <hr />
 
-      <section id="about">
-        <h2>About OnlineLearn</h2>
+      <section class="benefits">
+        <h2>Why Choose OnlineLearn?</h2>
         <p>
-          OnlineLearn provides flexible, low-cost learning opportunities for people worldwide. 
-          Gain practical skills taught by industry leaders and earn recognized certificates.
+          We provide a flexible learning experience that helps students develop
+          knowledge and practical skills.
+        </p>
+
+        <div class="benefits-list">
+          <article>
+            <h3>Learn Anywhere</h3>
+            <p>
+              Access your courses and learning materials wherever you have an
+              internet connection.
+            </p>
+          </article>
+
+          <article>
+            <h3>Flexible Learning</h3>
+            <p>
+              Learn at your own pace and organize your studies according to your
+              schedule.
+            </p>
+          </article>
+
+          <article>
+            <h3>Build Your Skills</h3>
+            <p>
+              Develop useful skills and gain knowledge that supports your
+              academic and career goals.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <hr />
+
+      <section class="featured-courses" id="courses">
+        <h2>Explore Our Courses</h2>
+        <p>
+          Discover courses designed to help you learn, grow, and achieve your
+          goals.
+        </p>
+
+        <div class="course-list">
+          <article class="course-card">
+            <h3>Web Development</h3>
+            <p>Learn how to create websites using HTML, CSS, and JavaScript.</p>
+            <a href="course-detail.html">View Course</a>
+          </article>
+
+          <article class="course-card">
+            <h3>Programming Fundamentals</h3>
+            <p>
+              Understand programming concepts and improve your problem-solving
+              skills.
+            </p>
+            <a href="course-detail.html">View Course</a>
+          </article>
+
+          <article class="course-card">
+            <h3>Database Systems</h3>
+            <p>Learn how databases store, organize, and manage information.</p>
+            <a href="course-detail.html">View Course</a>
+          </article>
+        </div>
+
+        <p>
+          <a href="courses.html">View All Courses</a> | 
+          <a href="resources.html">Browse Learning Resources</a>
         </p>
       </section>
 
       <hr />
 
-      <section id="contact">
+      <section class="about" id="about">
+        <h2>About OnlineLearn</h2>
+        <p>
+          OnlineLearn is an online learning platform that provides students with
+          access to educational opportunities beyond geographical boundaries.
+        </p>
+        <p>
+          Our goal is to make learning more accessible and flexible by helping
+          students explore courses, gain knowledge, and develop new skills
+          online.
+        </p>
+      </section>
+
+      <hr />
+
+      <section class="contact" id="contact">
         <h2>Contact Us</h2>
+        <p>
+          Do you have questions, feedback, or suggestions? We would love to hear
+          from you, or email us directly at 
+          <a href="mailto:support@onlinelearn.example">support@onlinelearn.example</a>.
+        </p>
         <form action="#" method="POST">
           <p>
             <label for="name">Name:</label><br />
@@ -212,7 +175,6 @@
           <button type="submit">Send Message</button>
         </form>
       </section>
-
     </main>
 
     <hr />
@@ -226,11 +188,14 @@
       <nav aria-label="Footer Navigation">
         <h4>Quick Links</h4>
         <ul>
+          <li><a href="index.html">Home</a></li>
           <li><a href="courses.html">All Courses</a></li>
+          <li><a href="course-detail.html">Featured Course Details</a></li>
+          <li><a href="resources.html">Learning Resources</a></li>
           <li><a href="dashboard.html">Student Dashboard</a></li>
           <li><a href="checkout.html">Checkout</a></li>
-          <li><a href="#privacy">Privacy Policy</a></li>
-          <li><a href="#terms">Terms of Service</a></li>
+          <li><a href="login.html">Log In</a></li>
+          <li><a href="signup.html">Sign Up</a></li>
         </ul>
       </nav>
 
