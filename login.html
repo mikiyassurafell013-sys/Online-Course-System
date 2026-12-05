@@ -2,39 +2,131 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Login - Online Course System</title>
     </head>
     <body>
-        <h1>Login to Your Account</h1>
+        <header>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a> |
+                <a href="courses.html">Courses</a> |
+                <a href="resources.html">Resources</a> |
+                <a href="dashboard.html">Dashboard</a> |
+                <a href="signup.html">Sign Up</a>
+            </nav>
+        </header>
 
-        <form action="/login" method="POST">
-            <div>
-                <label for="login-email">Email Address:</label>
-
-                <input type="email" id="login-email" name="email" required />
-            </div>
-
-            <br />
-
-            <div>
-                <label for="login-password">Password:</label>
-
-                <input
-                    type="password"
-                    id="login-password"
-                    name="password"
-                    required
-                />
-            </div>
-
-            <br />
-
-            <a href="index.html"><button type="submit">Log In</button></a>
-        </form>
-
-        <br />
         <hr />
 
-        <p>Don't have an account? <a href="signup.html">Sign up here</a>.</p>
+        <main>
+            <h1>Login to Your Account</h1>
+            <p>
+                Welcome back to <strong>OnlineLearn</strong>. Enter your details
+                below to access your courses.
+            </p>
+
+            <form action="dashboard.html" method="GET">
+                <fieldset>
+                    <legend>Account Credentials</legend>
+
+                    <div>
+                        <label for="login-email"
+                            >Email Address or Student ID:</label
+                        ><br />
+                        <input
+                            type="text"
+                            id="login-email"
+                            name="email_or_id"
+                            placeholder="e.g. student@example.com"
+                            required
+                        />
+                    </div>
+
+                    <br />
+
+                    <div>
+                        <label for="login-password">Password:</label><br />
+                        <input
+                            type="password"
+                            id="login-password"
+                            name="password"
+                            minlength="6"
+                            required
+                        />
+                    </div>
+
+                    <br />
+
+                    <div>
+                        <label for="role">Logging in as:</label><br />
+                        <select id="role" name="role">
+                            <option value="student" selected>Student</option>
+                            <option value="instructor">Instructor</option>
+                            <option value="admin">Administrator</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <br />
+
+                <fieldset>
+                    <legend>Session Options</legend>
+
+                    <div>
+                        <input
+                            type="checkbox"
+                            id="remember-me"
+                            name="remember_me"
+                            value="yes"
+                        />
+                        <label for="remember-me"
+                            >Remember me on this device</label
+                        >
+                    </div>
+
+                    <br />
+
+                    <div>
+                        <a href="#reset-password">Forgot your password?</a>
+                    </div>
+                </fieldset>
+
+                <br />
+
+                <div>
+                    <button type="submit">Log In</button>
+                    <button type="reset">Clear Form</button>
+                </div>
+            </form>
+
+            <br />
+
+            <section id="reset-password">
+                <h2>Password Recovery</h2>
+                <p>
+                    If you forgot your password, enter your registered email to
+                    request a reset link:
+                </p>
+                <form action="#" method="POST">
+                    <label for="recovery-email">Registered Email:</label>
+                    <input
+                        type="email"
+                        id="recovery-email"
+                        name="recovery_email"
+                        required
+                    />
+                    <button type="submit">Request Reset</button>
+                </form>
+            </section>
+        </main>
+
+        <hr />
+
+        <footer>
+            <p>
+                Don't have an account? <a href="signup.html">Sign up here</a>.
+            </p>
+            <p><a href="index.html">Back to Homepage</a></p>
+        </footer>
     </body>
 </html>
