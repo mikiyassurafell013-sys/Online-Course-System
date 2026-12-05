@@ -2,47 +2,196 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Sign Up - Online Course System</title>
     </head>
     <body>
+        <header>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a> |
+                <a href="courses.html">Courses</a> |
+                <a href="resources.html">Resources</a> |
+                <a href="dashboard.html">Dashboard</a> |
+                <a href="login.html">Log In</a>
+            </nav>
+        </header>
+
+        <hr />
+
         <h1>Create a New Account</h1>
+        <p>
+            Join <strong>OnlineLearn</strong> to enroll in courses, access
+            lessons, and track your progress.
+        </p>
 
-        <form action="/signup" method="POST">
-            <div>
-                <label for="signup-name">Full Name:</label>
+        <form action="dashboard.html" method="GET">
+            <fieldset>
+                <legend>Account Details</legend>
 
-                <input type="text" id="signup-name" name="fullname" required />
-            </div>
+                <div>
+                    <label for="signup-name">Full Name:</label><br />
+                    <input
+                        type="text"
+                        id="signup-name"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required
+                    />
+                </div>
+
+                <br />
+
+                <div>
+                    <label for="signup-email">Email Address:</label><br />
+                    <input
+                        type="email"
+                        id="signup-email"
+                        name="email"
+                        placeholder="you@example.com"
+                        required
+                    />
+                </div>
+
+                <br />
+
+                <div>
+                    <label for="signup-password">Password:</label><br />
+                    <input
+                        type="password"
+                        id="signup-password"
+                        name="password"
+                        minlength="8"
+                        required
+                    />
+                </div>
+
+                <br />
+
+                <div>
+                    <label for="signup-confirm-password"
+                        >Confirm Password:</label
+                    ><br />
+                    <input
+                        type="password"
+                        id="signup-confirm-password"
+                        name="confirm_password"
+                        minlength="8"
+                        required
+                    />
+                </div>
+            </fieldset>
+
+            <br />
+
+            <fieldset>
+                <legend>Learner Profile (Optional)</legend>
+
+                <div>
+                    <label for="signup-role">Account Type:</label><br />
+                    <select id="signup-role" name="role">
+                        <option value="student" selected>Student</option>
+                        <option value="instructor">Instructor</option>
+                    </select>
+                </div>
+
+                <br />
+
+                <div>
+                    <label for="signup-interest">Main Topic of Interest:</label
+                    ><br />
+                    <select id="signup-interest" name="interest">
+                        <option value="web-development">Web Development</option>
+                        <option value="programming-fundamentals">
+                            Programming Fundamentals
+                        </option>
+                        <option value="database-systems">
+                            Database Systems
+                        </option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <br />
+
+                <div>
+                    <span>Skill Level:</span><br />
+                    <input
+                        type="radio"
+                        id="skill-beginner"
+                        name="skill_level"
+                        value="beginner"
+                        checked
+                    />
+                    <label for="skill-beginner">Beginner</label>
+
+                    <input
+                        type="radio"
+                        id="skill-intermediate"
+                        name="skill_level"
+                        value="intermediate"
+                    />
+                    <label for="skill-intermediate">Intermediate</label>
+                    [12/4/26 5:13 PM] Now remember.:
+                    <input
+                        type="radio"
+                        id="skill-advanced"
+                        name="skill_level"
+                        value="advanced"
+                    />
+                    <label for="skill-advanced">Advanced</label>
+                </div>
+            </fieldset>
+
+            <br />
+
+            <fieldset>
+                <legend>Preferences &amp; Terms</legend>
+
+                <div>
+                    <input
+                        type="checkbox"
+                        id="signup-updates"
+                        name="updates"
+                        value="yes"
+                    />
+                    <label for="signup-updates"
+                        >Send me updates about new courses and lessons</label
+                    >
+                </div>
+
+                <br />
+
+                <div>
+                    <input
+                        type="checkbox"
+                        id="signup-terms"
+                        name="terms"
+                        value="agreed"
+                        required
+                    />
+                    <label for="signup-terms">
+                        I agree to the
+                        <a href="index.html#about">Terms and Conditions</a>
+                    </label>
+                </div>
+            </fieldset>
 
             <br />
 
             <div>
-                <label for="signup-email">Email Address:</label>
-
-                <input type="email" id="signup-email" name="email" required />
+                <button type="submit">Sign Up</button>
+                <button type="reset">Clear</button>
             </div>
-
-            <br />
-
-            <div>
-                <label for="signup-password">Password:</label>
-
-                <input
-                    type="password"
-                    id="signup-password"
-                    name="password"
-                    required
-                />
-            </div>
-
-            <br />
-
-            <a href="index.html"><button type="submit">Sign Up</button></a>
         </form>
 
         <br />
         <hr />
 
-        <p>Already have an account? <a href="login.html">Log in here</a>.</p>
+        <footer>
+            <p>
+                Already have an account? <a href="login.html">Log in here</a>.
+            </p>
+            <p><a href="index.html">Back to Home</a></p>
+        </footer>
     </body>
 </html>
